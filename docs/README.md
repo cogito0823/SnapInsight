@@ -1,8 +1,24 @@
-# SnapInsight 文档索引
+# SnapInsight Documentation Index
 
-从[项目协作指南](contributing.md)进入。通用[文档规范](governance/documentation.md)和[工作流程](governance/workflow.md)适用于 Codex 和 Cursor。
+Start with the [project guide](contributing.md). The shared [documentation rules](governance/documentation.md) and [workflow rules](governance/workflow.md) apply to Codex and Cursor.
 
-## 现行实施依据
+## Directory navigation
+
+The [documentation rules](governance/documentation.md) define the responsibilities of each category. The index below lists the documents and their current applicability.
+
+| Directory | Contents |
+| --- | --- |
+| [governance/](governance/) | Documentation and workflow rules, project configuration, and source records |
+| [discovery/](discovery/) | Requirements and technical exploration, open questions, and evidence |
+| [prd/](prd/) | Product requirements, scope, and acceptance criteria |
+| [rfcs/](rfcs/) | Recorded decisions, alternatives, and tradeoffs |
+| [design/](design/) | Architecture, component responsibilities, and implementation designs |
+| [specs/](specs/) | State, interface, and project governance contracts |
+| [plans/](plans/) | Implementation plans, progress, checklists, and reviews |
+| [product/](product/) | Compatibility, privacy, release, and store materials |
+| [assets/](assets/) | Media used in documentation |
+
+## Current implementation references
 
 <!-- governance:current:start -->
 - [SnapInsight extension architecture](design/extension-architecture.md)
@@ -18,12 +34,12 @@
 - [Project Governance Specification](specs/project-governance-spec.md)
 <!-- governance:current:end -->
 
-## 待审提案
+## Proposals under review
 
 <!-- governance:proposed:start -->
 <!-- governance:proposed:end -->
 
-## 当前工作记录
+## Current work records
 
 <!-- governance:records:start -->
 - [Approval and baseline evidence](plans/baseline-approvals.md)
@@ -32,7 +48,7 @@
 - [Shared Agent Governance Design Review](plans/shared-agent-governance-design-review.md)
 <!-- governance:records:end -->
 
-## 历史实现与验证
+## Historical implementation and verification
 
 <!-- governance:historical:start -->
 - [SnapInsight Extension and Local Service Design](design/extension-and-local-service-design.md)
@@ -53,11 +69,11 @@
 - [SnapInsight API Specification](specs/api-spec.md)
 <!-- governance:historical:end -->
 
-## 探索、发布与资源
+## Exploration, release, and resources
 
-- [探索记录](discovery/)记录范围澄清和技术验证。
-- [首版需求与范围问答](discovery/requirements-scope-questions.md)保留项目启动时的讨论记录。当前产品要求见上方 PRD。
-- [开发与发布流程](product/release-process.md)和[商店发布清单](product/chrome-web-store-checklist.md)指导发布。
-- [兼容性](product/compatibility.md)、[隐私政策](product/privacy-policy.md)（[HTML 版](product/privacy-policy.html)）及[商店文案](product/store-listing.md)描述产品发布信息。
-- [Changelog](../CHANGELOG.md)记录版本变更。最新 GitHub Release 与商店状态分别见[商店发布清单](product/chrome-web-store-checklist.md)。
-- [产品资料](product/)和[文档资源](assets/)包括版本历史、说明及图片。
+- [Discovery records](discovery/) document scope clarification and technical verification.
+- [Initial requirements and scope questions](discovery/requirements-scope-questions.md) preserve the discussions at project inception. Current product requirements are in the PRD above.
+- The [development and release process](product/release-process.md) and [store checklist](product/chrome-web-store-checklist.md) guide releases.
+- [Compatibility](product/compatibility.md), the [privacy policy](product/privacy-policy.md) ([HTML version](product/privacy-policy.html)), and the [store listing](product/store-listing.md) describe product release information.
+- The [changelog](../CHANGELOG.md) records version changes. The latest GitHub Release and store status are tracked in the [store checklist](product/chrome-web-store-checklist.md).
+- [Product materials](product/) and [documentation assets](assets/) include release history, reference material, and images.
